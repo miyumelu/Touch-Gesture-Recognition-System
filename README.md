@@ -7,6 +7,9 @@ A touch gesture recognition system for VB.NET programs to enable touchscreen sup
 1. Include the `Touch Gesture Recognition System.dll` as a reference in your project.
 2. (Extra) Change dimensions of the recognition system.
 
+## Update 15.12.2026: Library rework
+
+The library is being rebuilt and improved for the upcoming nxOS NT.
 
 ## Example (VB.NET)
 ```vbnet
