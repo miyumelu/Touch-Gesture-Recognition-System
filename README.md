@@ -1,15 +1,15 @@
-# Touch Gesture Recognition System (VB.NET)
+# Touch Gesture Recognition System (VB.NET) - not supported.
 
-A touch gesture recognition system for VB.NET programs to enable touchscreen support.
+A simple touch gesture recognition system for VB.NET programs to enable simple touchscreen support.
 
 ## Installation
 
 1. Include the `Touch Gesture Recognition System.dll` as a reference in your project.
 2. (Extra) Change dimensions of the recognition system.
 
-## Update 15.12.2026: Library rework
+## Update 19.12.2026: New construction of the API
 
-The library is being rebuilt and improved for the upcoming nxOS NT.
+The TGRS system is being phased out. I am currently working on a new design, which might also feature its own touch-enabled elements in the near future.
 
 ## Example (VB.NET)
 ```vbnet
